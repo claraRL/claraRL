@@ -1,12 +1,12 @@
 # Clara RALU--LEROY
 
-Étudiante en BUT Informatique (3e année) Spécialisation : Développement d'Applications.
+Étudiante en BUT Informatique (3e année).
 *À la recherche d'une alternance d'un an — Début : Septembre 2026 — Rythme : 1 semaine IUT / 1 semaine entreprise*
 
 ---
 
 ## 🚀 À propos
-Étudiante à l'IUT de Vélizy, je me spécialise dans le **développement d'applications**. Mon parcours mixte entre la biologie et l'informatique m'a dotée d'une grande **adaptabilité**. Passionnée par le tir à l'arc depuis 13 ans, je transpose la **rigueur** et la **précision** de ce sport dans chaque projet logiciel que je conçois.
+Étudiante à l'IUT de Vélizy en BUT 3ème année d'informatique. Mon parcours mixte entre la biologie et l'informatique m'a dotée d'une grande **adaptabilité**. Passionnée par le tir à l'arc depuis 13 ans, je transpose la **rigueur** et la **précision** de ce sport dans chaque projet logiciel que je conçois.
 
 ### 📱 Développement Logiciel & Mobile
 * **Langages :** ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
