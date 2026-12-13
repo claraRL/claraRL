@@ -1,7 +1,7 @@
 # Clara RALU--LEROY
 
 Étudiante en BUT Informatique (3e année).
-*À la recherche d'une alternance d'un an — Début : Septembre 2026 — Rythme : 1 semaine IUT / 1 semaine entreprise*
+*À la recherche d'un stage de 3 à 5 mois — Début : 8 Mars 2027*
 
 ---
 
